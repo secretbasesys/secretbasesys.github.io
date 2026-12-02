@@ -559,7 +559,7 @@ img{max-width:100%;}
 
 /* ── responsive ───────────────────────── */
 @media (min-width:721px){
-  .search{order:1;flex:0 1 330px;}
+  .search{order:1;flex:1 1 280px;}
   .chips{order:2;flex:1 1 auto;}
   .count{order:3;}
   .toggle{order:4;}
