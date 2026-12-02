@@ -1,0 +1,117 @@
+{
+  "updated": "2026-12-03",
+  "genres": [
+    { "key": "all", "name": "전체", "accent": "#f5c542" },
+    { "key": "tactic", "name": "전술/퍼즐", "accent": "#6fd3ff" },
+    { "key": "dice", "name": "덱/주사위", "accent": "#c58bff" },
+    { "key": "board", "name": "디펜스/보드", "accent": "#f5c542" },
+    { "key": "action", "name": "액션/로그라이크", "accent": "#58e39a" }
+  ],
+  "games": [
+    {
+      "slug": "crown-and-hex",
+      "title": "크라운 앤 헥스",
+      "en": "Crown & Hex",
+      "version": "v3.3.0",
+      "date": "2026-12-02",
+      "genre": "board",
+      "desc": "헥스 영지를 개척하고 공급망을 이어 왕국을 세우는 보드게임 로그라이트.",
+      "tags": ["헥스 개척", "공급망", "무한 개척"],
+      "url": "https://secretbasesys.github.io/crown-and-hex/",
+      "thumb": "thumbs/crown-and-hex.webp",
+      "accent": "#f5c542",
+      "badge": "NEW"
+    },
+    {
+      "slug": "spark-squad",
+      "title": "스파크 스쿼드",
+      "en": "Spark Squad",
+      "version": "v3.6.0",
+      "date": "2026-12-01",
+      "genre": "tactic",
+      "desc": "6×6 격자에서 밀치고 당겨 적의 예고선을 뒤집는 턴제 전술 퍼즐.",
+      "tags": ["예고선 뒤집기", "밀치기", "무한 되돌리기"],
+      "url": "https://secretbasesys.github.io/spark-squad/",
+      "thumb": "thumbs/spark-squad.webp",
+      "accent": "#6fd3ff"
+    },
+    {
+      "slug": "coaster-dice-tactics",
+      "title": "스펠 다이스",
+      "en": "Spell Dice",
+      "version": "v6.0.0",
+      "date": "2026-11-30",
+      "genre": "dice",
+      "desc": "주사위 눈을 조합해 룬 스킬을 터뜨리는 주사위 전투 RPG.",
+      "tags": ["주사위 조합", "룬 스킬", "빙고 폭발"],
+      "url": "https://secretbasesys.github.io/coaster-dice-tactics/",
+      "thumb": "thumbs/coaster-dice-tactics.webp",
+      "accent": "#c58bff"
+    },
+    {
+      "slug": "bastion-architect",
+      "title": "성채의 설계자",
+      "en": "Bastion Architect",
+      "version": "v5.9.0",
+      "date": "2026-11-29",
+      "genre": "board",
+      "desc": "카드로 침공로를 깔고 성벽으로 미로를 만드는 타일 드래프팅 디펜스.",
+      "tags": ["타일 드래프팅", "미로 건설", "타워 디펜스"],
+      "url": "https://secretbasesys.github.io/bastion-architect/",
+      "thumb": "thumbs/bastion-architect.webp",
+      "accent": "#f5c542"
+    },
+    {
+      "slug": "pack-forge-tactics",
+      "title": "백팩 포지 택틱스",
+      "en": "Pack Forge Tactics",
+      "version": "v5.1.0",
+      "date": "2026-11-28",
+      "genre": "tactic",
+      "desc": "가방 칸에 아이템을 맞춰 넣어 시너지를 터뜨리는 오토배틀러.",
+      "tags": ["가방 그리드", "시너지", "오토배틀"],
+      "url": "https://secretbasesys.github.io/pack-forge-tactics/",
+      "thumb": "thumbs/pack-forge-tactics.webp",
+      "accent": "#6fd3ff"
+    },
+    {
+      "slug": "dice-chain-rpg",
+      "title": "다이스 체인 RPG",
+      "en": "Dice Chain RPG",
+      "version": "v7.27.0",
+      "date": "2026-11-27",
+      "genre": "dice",
+      "desc": "주사위 눈을 단조하고 연쇄를 터뜨리는 도파민 로그라이크 덱빌더.",
+      "tags": ["주사위 단조", "연쇄 배율", "클래스 6종"],
+      "url": "https://secretbasesys.github.io/dice-chain-rpg/",
+      "thumb": "thumbs/dice-chain-rpg.webp",
+      "accent": "#c58bff"
+    },
+    {
+      "slug": "tiny-pixel-rogue",
+      "title": "타이니 픽셀 로그",
+      "en": "Tiny Pixel Rogue",
+      "version": "v4",
+      "date": "2026-11-25",
+      "genre": "action",
+      "desc": "거점 마을에서 의뢰를 받아 던전을 파고드는 픽셀 턴제 로그라이크.",
+      "tags": ["마을 거점", "턴제 전투", "시드 공유"],
+      "url": "https://secretbasesys.github.io/tiny-pixel-rogue/",
+      "thumb": "thumbs/tiny-pixel-rogue.webp",
+      "accent": "#58e39a"
+    },
+    {
+      "slug": "slime-survivor",
+      "title": "슬라임 서바이버",
+      "en": "Slime Survivor",
+      "version": "v1",
+      "date": "2026-11-25",
+      "genre": "action",
+      "desc": "끝없이 몰려오는 슬라임을 베어내는 액션 서바이버.",
+      "tags": ["뱀서라이크", "자동 공격", "레벨업 강화"],
+      "url": "./slime-survivor/",
+      "thumb": "thumbs/slime-survivor.webp",
+      "accent": "#58e39a"
+    }
+  ]
+}

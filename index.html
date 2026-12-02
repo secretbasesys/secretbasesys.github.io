@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>픽셀 아케이드 — 만든 게임 한눈에</title>
+<meta name="description" content="지금까지 만든 게임 8종을 한 곳에서. 썸네일을 보고 골라 바로 플레이하세요.">
+<meta name="theme-color" content="#0b0b14">
+<meta property="og:title" content="픽셀 아케이드">
+<meta property="og:description" content="지금까지 만든 게임 8종을 한 곳에서. 골라서 바로 플레이.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="logo_cab.png">
+<link rel="apple-touch-icon" href="logo_cab.png">
+<link rel="preload" href="fonts/Galmuri11-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#grid">게임 목록으로 건너뛰기</a>
+
+<header class="head">
+  <div class="wrap head-top">
+    <a class="brand" href="./" aria-label="픽셀 아케이드 홈">
+      <img class="brand-mark" src="logo_cab.png" alt="" width="32" height="36">
+      <span class="brand-text">
+        <strong class="brand-title">픽셀 아케이드</strong>
+        <span class="brand-sub">PIXEL ARCADE · 영석님의 게임 보관함</span>
+      </span>
+    </a>
+    <p class="stat" aria-live="polite"><span class="stat-num" id="totalNum">8</span><span class="stat-lab">GAMES</span></p>
+  </div>
+
+  <div class="toolbar">
+    <div class="wrap toolbar-in">
+      <div class="search">
+        <svg class="search-ico" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+          <path d="M8.5 2.5a6 6 0 1 0 3.7 10.7l4.1 4.1 1.4-1.4-4.1-4.1A6 6 0 0 0 8.5 2.5zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z" fill="currentColor"/>
+        </svg>
+        <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="게임 이름이나 키워드로 찾기" aria-label="게임 검색">
+      </div>
+      <button class="toggle" id="newtab" type="button" role="switch" aria-checked="true">
+        <span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span>
+        <span class="toggle-label">새 탭</span>
+      </button>
+      <div class="chips" id="chips" role="group" aria-label="장르 필터"></div>
+      <p class="count" id="count">총 8종</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1 class="hero">골라서 바로 플레이<span class="hero-dot">.</span></h1>
+  <p class="hero-sub">지금까지 만든 게임을 한 곳에 모았습니다. 카드를 누르면 바로 시작됩니다.</p>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="empty" id="empty" hidden>
+    <p class="empty-title">찾는 게임이 없습니다</p>
+    <p class="empty-sub">다른 키워드로 검색하거나 필터를 초기화해 보세요.</p>
+    <button class="empty-btn" id="reset" type="button">전체 보기</button>
+  </div>
+
+  <p class="load-error" id="loadError" hidden>게임 목록을 불러오지 못했습니다. 새로고침해 주세요.</p>
+</main>
+
+<footer class="foot wrap">
+  <p class="foot-line">매일 아침 새 게임이 이 아케이드에 추가됩니다</p>
+  <p class="foot-sub"><span id="footCount">8종</span> · 마지막 갱신 <span id="footDate">2026.12.03</span></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+raw_thumbs/
+shots/
+grab*.py
+qa*.py
+ver.py
+make_thumbs.py
+make_logo.py
