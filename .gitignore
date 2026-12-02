@@ -1,6 +1,8 @@
 raw_thumbs/
 shots/
 grab*.py
+play2.py
+btns.py
 qa*.py
 ver.py
 make_thumbs.py
