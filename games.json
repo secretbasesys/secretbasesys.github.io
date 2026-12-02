@@ -32,15 +32,16 @@
    "slug": "sky-breaker",
    "title": "스카이 브레이커",
    "en": "Sky Breaker",
-   "version": "v1.4.0",
+   "version": "v1.5.0",
    "date": "2026-12-03",
    "genre": "action",
-   "desc": "동력을 나누고 선원을 배치해 적 비공정의 급소를 부수는 천공 함교 로그라이트. 유물 32 · 사건 32 · 드론 격납고 · 보스 인트로.",
+   "desc": "동력을 나누고 선원을 배치해 적 비공정의 급소를 부수는 천공 함교 로그라이트. 3단 구름 패럴럭스 하늘 · 이온·산포 무기 · 유물 36 · 사건 35 · 적 20 · 승천 밸런스.",
    "tags": [
     "함교 전술",
     "동력 배분",
     "박자 전투",
-    "드론 격납고"
+    "이온 봉인",
+    "하늘 패럴럭스"
    ],
    "url": "https://secretbasesys.github.io/sky-breaker/",
    "thumb": "thumbs/sky-breaker.webp",
