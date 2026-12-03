@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "genres": [
   {
    "key": "all",
@@ -28,6 +28,26 @@
   }
  ],
  "games": [
+  {
+   "slug": "bounce-breaker",
+   "title": "바운스 브레이커",
+   "en": "Bounce Breaker",
+   "version": "v1.0.0",
+   "date": "2026-12-04",
+   "genre": "action",
+   "desc": "구슬을 끌어 조준해 페그를 튕기고, 모은 위력으로 영웅이 몬스터를 때리는 16비트 파칭코 던전 로그라이트. 황금 별 치명타 2배, 폭탄 통·에메랄드 리프레시·방패·코인 페그, 7가지 보드 패턴과 회전 막대·범퍼·텔레포트·슬링샷, 영웅 4·구슬 17·유물 24·사건 12·보스 3(보드 기믹), 승천 0~5·오늘의 시련.",
+   "tags": [
+    "파칭코",
+    "구슬 튕기기",
+    "던전 로그라이크",
+    "치명타 연출",
+    "픽셀 아트"
+   ],
+   "url": "https://secretbasesys.github.io/bounce-breaker/",
+   "thumb": "thumbs/bounce-breaker.webp",
+   "accent": "#8fe8ff",
+   "badge": "NEW"
+  },
   {
    "slug": "sky-breaker",
    "title": "스카이 브레이커",
