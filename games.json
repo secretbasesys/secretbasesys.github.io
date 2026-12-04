@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "genres": [
   {
    "key": "all",
@@ -29,6 +29,26 @@
  ],
  "games": [
   {
+   "slug": "deep-core-miner",
+   "title": "딥 코어 마이너",
+   "en": "Deep Core Miner",
+   "version": "v1.0.0",
+   "date": "2026-12-05",
+   "genre": "action",
+   "desc": "0.5초 만에 직관적으로 읽히는 16비트 픽셀 채굴 게임. 지상 기지에서 4방향으로 파고들어 구리·은·에메랄드·금·루비·별빛 수정을 캐고, 제트팩으로 올라와 경쾌한 타격음과 함께 자동 정산한 뒤 드릴·제트팩·연료·가방·장갑·소나를 강화합니다. 연료·가방·선체를 관리하며 5개 지질 바이옴(햇살 토양 0~90m → 석회 동굴 → 자수정 맥 → 용암 현무암 → 고대 코어 500m 태양의 심장)을 통과합니다. 불안정 낙석·용암 포켓·가스 분출·결정 딱정벌레·고대 골렘, 100/200/300/400m 승강구, 소나 파동과 다이너마이트, 도감·업적·오늘의 시련·심연 무한 모드. 키보드 WASD/방향키 + 터치 4방향.",
+   "tags": [
+    "채굴",
+    "4방향 굴착",
+    "리스크-리워드",
+    "업그레이드",
+    "픽셀 아트"
+   ],
+   "url": "https://secretbasesys.github.io/deep-core-miner/",
+   "thumb": "thumbs/deep-core-miner.webp",
+   "accent": "#f0b95a",
+   "badge": "NEW"
+  },
+  {
    "slug": "battle-stones",
    "title": "바둑돌 전장",
    "en": "Battle Stones",
@@ -46,7 +66,7 @@
    "url": "https://secretbasesys.github.io/battle-stones/",
    "thumb": "thumbs/battle-stones.webp",
    "accent": "#6cbf62",
-   "badge": "NEW"
+   "badge": "UPD"
   },
   {
    "slug": "bounce-breaker",
