@@ -1,248 +1,248 @@
 {
- "updated": "2026-12-05",
- "genres": [
-  {
-   "key": "all",
-   "name": "전체",
-   "accent": "#f5c542"
-  },
-  {
-   "key": "tactic",
-   "name": "전술/퍼즐",
-   "accent": "#6fd3ff"
-  },
-  {
-   "key": "dice",
-   "name": "덱/주사위",
-   "accent": "#c58bff"
-  },
-  {
-   "key": "board",
-   "name": "디펜스/보드",
-   "accent": "#f5c542"
-  },
-  {
-   "key": "action",
-   "name": "액션/로그라이크",
-   "accent": "#58e39a"
-  }
- ],
- "games": [
-  {
-   "slug": "deep-core-miner",
-   "title": "딥 코어 마이너",
-   "en": "Deep Core Miner",
-   "version": "v1.1.0",
-   "date": "2026-12-05",
-   "genre": "action",
-   "desc": "0.5초 만에 읽히는 16비트 픽셀 채굴 게임. 4방향으로 파고들어 광물을 캐고, 제트팩으로 지상에 돌아와 자동 정산한 뒤 드릴·제트팩·연료·가방·장갑·소나를 강화합니다. 연료·가방·선체를 관리하며 5개 지질 바이옴과 500m 태양의 심장을 향해 내려가고, 낙석·용암·가스·딱정벌레·고대 골렘, 100/200/300/400m 승강구(양방향 이동), 소나 스캔과 다이너마이트, 도감·업적·오늘의 시련·심연 무한 모드를 갖췄습니다. 터치 4방향·WASD.",
-   "tags": [
-    "채굴",
-    "4방향 굴착",
-    "리스크-리워드",
-    "업그레이드",
-    "픽셀 아트"
-   ],
-   "url": "https://secretbasesys.github.io/deep-core-miner/",
-   "thumb": "thumbs/deep-core-miner.webp",
-   "accent": "#f0b95a",
-   "badge": "NEW"
-  },
-  {
-   "slug": "battle-stones",
-   "title": "바둑돌 전장",
-   "en": "Battle Stones",
-   "version": "v1.5.4",
-   "date": "2026-12-04",
-   "genre": "tactic",
-   "desc": "FM 2D 매치 엔진 결의 대규모 실시간 전술 전투. 병사 하나가 얼굴 새긴 바둑돌 하나 — 60~300명이 부대 단위로 밀고 부딪히고, 측면·후방 피격과 기병 돌격 충격으로 사기가 꺾이면 부대가 패주하며 전선이 연쇄로 무너진다. 부대를 탭해 이동, 적을 탭해 돌격·집중 사격, 화살표를 끌어 전술 명령(일시정지 중 가능·1×/2×). 45° 대각 진형(↖◀▲▶↗)과 궁수 사거리·사선 미리보기 링, 지휘 능력 3종(나팔·집중 사격·철벽), 적 병종 확장(중장보병=단단한 방패벽·화살 저항, 광전사=사기 면역·방어무시), 후반 8전장 캠페인(사수·성문 파괴 임무, 최후의 결전 9부대 6분)과 군단 편성(증원·훈련·숙련 특성·강화 5종), 50~150 커스텀 전투·편성 7종, 승천 재시작, 부대별 전과 표와 오늘의 MVP·전투 하이라이트(카메라 강조·배너·슬로모션·끄기), 적 부대 정보 카드(특성·대응법), 부대 통산 전과(격파·패주 기여·피해·MVP) 기록.",
-   "tags": [
-    "대규모 전술",
-    "사기·패주",
-    "부대별 MVP",
-    "대각 진형",
-    "하이라이트 연출"
-   ],
-   "url": "https://secretbasesys.github.io/battle-stones/",
-   "thumb": "thumbs/battle-stones.webp",
-   "accent": "#6cbf62",
-   "badge": "UPD"
-  },
-  {
-   "slug": "bounce-breaker",
-   "title": "바운스 브레이커",
-   "en": "Bounce Breaker",
-   "version": "v1.3.2",
-   "date": "2026-12-04",
-   "genre": "action",
-   "desc": "구슬을 끌어 조준해 페그를 튕기고, 모은 위력으로 영웅이 몬스터를 때리는 16비트 파칭코 던전 로그라이트. 황금 별 치명타 보드 전체 황금 플래시·×2!, 폭탄 화염 충격파, 적 의도·표적 배지, 데스크톱 샷 요약·유물 패널, 픽셀 상인 상점. 7가지 보드 패턴+움직이는 범퍼·가속 링, 불·얼음·번개 속성 공명, 영웅 4·구슬 21·유물 30·사건 16·보스 3, 승천 0~5·오늘의 시련·끝없는 심연(보스 광폭 변형). 봇 오토시뮬 24런으로 승천 곡선(100%→25%)과 영웅 승률 격차를 검증.",
-   "tags": [
-    "파칭코",
-    "구슬 튕기기",
-    "던전 로그라이크",
-    "치명타 연출",
-    "픽셀 아트"
-   ],
-   "url": "https://secretbasesys.github.io/bounce-breaker/",
-   "thumb": "thumbs/bounce-breaker.webp",
-   "accent": "#8fe8ff",
-   "badge": null
-  },
-  {
-   "slug": "sky-breaker",
-   "title": "스카이 브레이커",
-   "en": "Sky Breaker",
-   "version": "v1.6.0",
-   "date": "2026-12-03",
-   "genre": "action",
-   "desc": "하늘에서 두 비공정이 포격전을 벌이는 천공 함교 로그라이트. 적 함선의 급소(조타·방벽·포대·보일러)를 직접 조준해 부수고, 구획 타일 탭으로 동력을 나누고, 일제사격 한 번으로 포탄이 날아가 꽂히는 전투 연출 · 이온·산포·인양 무기 · 유물 36 · 사건 35 · 적 20.",
-   "tags": [
-    "함교 전술",
-    "동력 배분",
-    "턴 전투",
-    "표적 조준",
-    "포격 연출"
-   ],
-   "url": "https://secretbasesys.github.io/sky-breaker/",
-   "thumb": "thumbs/sky-breaker.webp",
-   "accent": "#e0a34a",
-   "badge": "UPD"
-  },
-  {
-   "slug": "crown-and-hex",
-   "title": "크라운 앤 헥스",
-   "en": "Crown & Hex",
-   "version": "v3.3.0",
-   "date": "2026-12-02",
-   "genre": "board",
-   "desc": "헥스 영지를 개척하고 공급망을 이어 왕국을 세우는 보드게임 로그라이트.",
-   "tags": [
-    "헥스 개척",
-    "공급망",
-    "무한 개척"
-   ],
-   "url": "https://secretbasesys.github.io/crown-and-hex/",
-   "thumb": "thumbs/crown-and-hex.webp",
-   "accent": "#f5c542"
-  },
-  {
-   "slug": "spark-squad",
-   "title": "스파크 스쿼드",
-   "en": "Spark Squad",
-   "version": "v3.6.0",
-   "date": "2026-12-01",
-   "genre": "tactic",
-   "desc": "6×6 격자에서 밀치고 당겨 적의 예고선을 뒤집는 턴제 전술 퍼즐.",
-   "tags": [
-    "예고선 뒤집기",
-    "밀치기",
-    "무한 되돌리기"
-   ],
-   "url": "https://secretbasesys.github.io/spark-squad/",
-   "thumb": "thumbs/spark-squad.webp",
-   "accent": "#6fd3ff"
-  },
-  {
-   "slug": "coaster-dice-tactics",
-   "title": "스펠 다이스",
-   "en": "Spell Dice",
-   "version": "v6.0.0",
-   "date": "2026-11-30",
-   "genre": "dice",
-   "desc": "주사위 눈을 조합해 룬 스킬을 터뜨리는 주사위 전투 RPG.",
-   "tags": [
-    "주사위 조합",
-    "룬 스킬",
-    "빙고 폭발"
-   ],
-   "url": "https://secretbasesys.github.io/coaster-dice-tactics/",
-   "thumb": "thumbs/coaster-dice-tactics.webp",
-   "accent": "#c58bff"
-  },
-  {
-   "slug": "bastion-architect",
-   "title": "성채의 설계자",
-   "en": "Bastion Architect",
-   "version": "v5.9.0",
-   "date": "2026-11-29",
-   "genre": "board",
-   "desc": "카드로 침공로를 깔고 성벽으로 미로를 만드는 타일 드래프팅 디펜스.",
-   "tags": [
-    "타일 드래프팅",
-    "미로 건설",
-    "타워 디펜스"
-   ],
-   "url": "https://secretbasesys.github.io/bastion-architect/",
-   "thumb": "thumbs/bastion-architect.webp",
-   "accent": "#f5c542"
-  },
-  {
-   "slug": "pack-forge-tactics",
-   "title": "백팩 포지 택틱스",
-   "en": "Pack Forge Tactics",
-   "version": "v5.1.0",
-   "date": "2026-11-28",
-   "genre": "tactic",
-   "desc": "가방 칸에 아이템을 맞춰 넣어 시너지를 터뜨리는 오토배틀러.",
-   "tags": [
-    "가방 그리드",
-    "시너지",
-    "오토배틀"
-   ],
-   "url": "https://secretbasesys.github.io/pack-forge-tactics/",
-   "thumb": "thumbs/pack-forge-tactics.webp",
-   "accent": "#6fd3ff"
-  },
-  {
-   "slug": "dice-chain-rpg",
-   "title": "다이스 체인 RPG",
-   "en": "Dice Chain RPG",
-   "version": "v7.27.0",
-   "date": "2026-11-27",
-   "genre": "dice",
-   "desc": "주사위 눈을 단조하고 연쇄를 터뜨리는 도파민 로그라이크 덱빌더.",
-   "tags": [
-    "주사위 단조",
-    "연쇄 배율",
-    "클래스 6종"
-   ],
-   "url": "https://secretbasesys.github.io/dice-chain-rpg/",
-   "thumb": "thumbs/dice-chain-rpg.webp",
-   "accent": "#c58bff"
-  },
-  {
-   "slug": "tiny-pixel-rogue",
-   "title": "타이니 픽셀 로그",
-   "en": "Tiny Pixel Rogue",
-   "version": "v4",
-   "date": "2026-11-25",
-   "genre": "action",
-   "desc": "거점 마을에서 의뢰를 받아 던전을 파고드는 픽셀 턴제 로그라이크.",
-   "tags": [
-    "마을 거점",
-    "턴제 전투",
-    "시드 공유"
-   ],
-   "url": "https://secretbasesys.github.io/tiny-pixel-rogue/",
-   "thumb": "thumbs/tiny-pixel-rogue.webp",
-   "accent": "#58e39a"
-  },
-  {
-   "slug": "slime-survivor",
-   "title": "슬라임 서바이버",
-   "en": "Slime Survivor",
-   "version": "v1",
-   "date": "2026-11-25",
-   "genre": "action",
-   "desc": "끝없이 몰려오는 슬라임을 베어내는 액션 서바이버.",
-   "tags": [
-    "뱀서라이크",
-    "자동 공격",
-    "레벨업 강화"
-   ],
-   "url": "./slime-survivor/",
-   "thumb": "thumbs/slime-survivor.webp",
-   "accent": "#58e39a"
-  }
- ]
+  "updated": "2026-12-05",
+  "genres": [
+    {
+      "key": "all",
+      "name": "전체",
+      "accent": "#f5c542"
+    },
+    {
+      "key": "tactic",
+      "name": "전술/퍼즐",
+      "accent": "#6fd3ff"
+    },
+    {
+      "key": "dice",
+      "name": "덱/주사위",
+      "accent": "#c58bff"
+    },
+    {
+      "key": "board",
+      "name": "디펜스/보드",
+      "accent": "#f5c542"
+    },
+    {
+      "key": "action",
+      "name": "액션/로그라이크",
+      "accent": "#58e39a"
+    }
+  ],
+  "games": [
+    {
+      "slug": "deep-core-miner",
+      "title": "딥 코어 마이너",
+      "en": "Deep Core Miner",
+      "version": "v1.2.0",
+      "date": "2026-12-05",
+      "genre": "action",
+      "desc": "0.5초 만에 읽히는 16비트 픽셀 채굴 게임. 4방향으로 파고들어 광물을 캐고, 제트팩으로 지상에 돌아와 자동 정산한 뒤 드릴·제트팩·연료·가방·장갑·소나를 강화합니다. 3초 안에 이어 캐면 붙는 연쇄 콤보(×1.2→×1.5→×2.0)와 값 2.2배 황금 광맥, 유물 금고에서 각성하는 8종 패시브(자석 흡입·용암 경감·광물 가치 등), 용암층의 열기·불티와 고대 코어층의 발광 유적, 500m 태양의 심장 3단 균열·충격파 엔딩, 오늘의 시련 기록(깊이·정산·연쇄)과 깊이에 반응하는 상인. 연료·가방·선체 관리, 5개 지질 바이옴, 100/200/300/400m 승강구, 소나·다이너마이트, 도감·업적 19·심연 무한 모드. 터치 4방향·WASD.",
+      "tags": [
+        "채굴",
+        "연쇄 콤보",
+        "유물 패시브",
+        "리스크-리워드",
+        "픽셀 아트"
+      ],
+      "url": "https://secretbasesys.github.io/deep-core-miner/",
+      "thumb": "thumbs/deep-core-miner.webp",
+      "accent": "#f0b95a",
+      "badge": "NEW"
+    },
+    {
+      "slug": "battle-stones",
+      "title": "바둑돌 전장",
+      "en": "Battle Stones",
+      "version": "v1.5.4",
+      "date": "2026-12-04",
+      "genre": "tactic",
+      "desc": "FM 2D 매치 엔진 결의 대규모 실시간 전술 전투. 병사 하나가 얼굴 새긴 바둑돌 하나 — 60~300명이 부대 단위로 밀고 부딪히고, 측면·후방 피격과 기병 돌격 충격으로 사기가 꺾이면 부대가 패주하며 전선이 연쇄로 무너진다. 부대를 탭해 이동, 적을 탭해 돌격·집중 사격, 화살표를 끌어 전술 명령(일시정지 중 가능·1×/2×). 45° 대각 진형(↖◀▲▶↗)과 궁수 사거리·사선 미리보기 링, 지휘 능력 3종(나팔·집중 사격·철벽), 적 병종 확장(중장보병=단단한 방패벽·화살 저항, 광전사=사기 면역·방어무시), 후반 8전장 캠페인(사수·성문 파괴 임무, 최후의 결전 9부대 6분)과 군단 편성(증원·훈련·숙련 특성·강화 5종), 50~150 커스텀 전투·편성 7종, 승천 재시작, 부대별 전과 표와 오늘의 MVP·전투 하이라이트(카메라 강조·배너·슬로모션·끄기), 적 부대 정보 카드(특성·대응법), 부대 통산 전과(격파·패주 기여·피해·MVP) 기록.",
+      "tags": [
+        "대규모 전술",
+        "사기·패주",
+        "부대별 MVP",
+        "대각 진형",
+        "하이라이트 연출"
+      ],
+      "url": "https://secretbasesys.github.io/battle-stones/",
+      "thumb": "thumbs/battle-stones.webp",
+      "accent": "#6cbf62",
+      "badge": "UPD"
+    },
+    {
+      "slug": "bounce-breaker",
+      "title": "바운스 브레이커",
+      "en": "Bounce Breaker",
+      "version": "v1.3.2",
+      "date": "2026-12-04",
+      "genre": "action",
+      "desc": "구슬을 끌어 조준해 페그를 튕기고, 모은 위력으로 영웅이 몬스터를 때리는 16비트 파칭코 던전 로그라이트. 황금 별 치명타 보드 전체 황금 플래시·×2!, 폭탄 화염 충격파, 적 의도·표적 배지, 데스크톱 샷 요약·유물 패널, 픽셀 상인 상점. 7가지 보드 패턴+움직이는 범퍼·가속 링, 불·얼음·번개 속성 공명, 영웅 4·구슬 21·유물 30·사건 16·보스 3, 승천 0~5·오늘의 시련·끝없는 심연(보스 광폭 변형). 봇 오토시뮬 24런으로 승천 곡선(100%→25%)과 영웅 승률 격차를 검증.",
+      "tags": [
+        "파칭코",
+        "구슬 튕기기",
+        "던전 로그라이크",
+        "치명타 연출",
+        "픽셀 아트"
+      ],
+      "url": "https://secretbasesys.github.io/bounce-breaker/",
+      "thumb": "thumbs/bounce-breaker.webp",
+      "accent": "#8fe8ff",
+      "badge": null
+    },
+    {
+      "slug": "sky-breaker",
+      "title": "스카이 브레이커",
+      "en": "Sky Breaker",
+      "version": "v1.6.0",
+      "date": "2026-12-03",
+      "genre": "action",
+      "desc": "하늘에서 두 비공정이 포격전을 벌이는 천공 함교 로그라이트. 적 함선의 급소(조타·방벽·포대·보일러)를 직접 조준해 부수고, 구획 타일 탭으로 동력을 나누고, 일제사격 한 번으로 포탄이 날아가 꽂히는 전투 연출 · 이온·산포·인양 무기 · 유물 36 · 사건 35 · 적 20.",
+      "tags": [
+        "함교 전술",
+        "동력 배분",
+        "턴 전투",
+        "표적 조준",
+        "포격 연출"
+      ],
+      "url": "https://secretbasesys.github.io/sky-breaker/",
+      "thumb": "thumbs/sky-breaker.webp",
+      "accent": "#e0a34a",
+      "badge": "UPD"
+    },
+    {
+      "slug": "crown-and-hex",
+      "title": "크라운 앤 헥스",
+      "en": "Crown & Hex",
+      "version": "v3.3.0",
+      "date": "2026-12-02",
+      "genre": "board",
+      "desc": "헥스 영지를 개척하고 공급망을 이어 왕국을 세우는 보드게임 로그라이트.",
+      "tags": [
+        "헥스 개척",
+        "공급망",
+        "무한 개척"
+      ],
+      "url": "https://secretbasesys.github.io/crown-and-hex/",
+      "thumb": "thumbs/crown-and-hex.webp",
+      "accent": "#f5c542"
+    },
+    {
+      "slug": "spark-squad",
+      "title": "스파크 스쿼드",
+      "en": "Spark Squad",
+      "version": "v3.6.0",
+      "date": "2026-12-01",
+      "genre": "tactic",
+      "desc": "6×6 격자에서 밀치고 당겨 적의 예고선을 뒤집는 턴제 전술 퍼즐.",
+      "tags": [
+        "예고선 뒤집기",
+        "밀치기",
+        "무한 되돌리기"
+      ],
+      "url": "https://secretbasesys.github.io/spark-squad/",
+      "thumb": "thumbs/spark-squad.webp",
+      "accent": "#6fd3ff"
+    },
+    {
+      "slug": "coaster-dice-tactics",
+      "title": "스펠 다이스",
+      "en": "Spell Dice",
+      "version": "v6.0.0",
+      "date": "2026-11-30",
+      "genre": "dice",
+      "desc": "주사위 눈을 조합해 룬 스킬을 터뜨리는 주사위 전투 RPG.",
+      "tags": [
+        "주사위 조합",
+        "룬 스킬",
+        "빙고 폭발"
+      ],
+      "url": "https://secretbasesys.github.io/coaster-dice-tactics/",
+      "thumb": "thumbs/coaster-dice-tactics.webp",
+      "accent": "#c58bff"
+    },
+    {
+      "slug": "bastion-architect",
+      "title": "성채의 설계자",
+      "en": "Bastion Architect",
+      "version": "v5.9.0",
+      "date": "2026-11-29",
+      "genre": "board",
+      "desc": "카드로 침공로를 깔고 성벽으로 미로를 만드는 타일 드래프팅 디펜스.",
+      "tags": [
+        "타일 드래프팅",
+        "미로 건설",
+        "타워 디펜스"
+      ],
+      "url": "https://secretbasesys.github.io/bastion-architect/",
+      "thumb": "thumbs/bastion-architect.webp",
+      "accent": "#f5c542"
+    },
+    {
+      "slug": "pack-forge-tactics",
+      "title": "백팩 포지 택틱스",
+      "en": "Pack Forge Tactics",
+      "version": "v5.1.0",
+      "date": "2026-11-28",
+      "genre": "tactic",
+      "desc": "가방 칸에 아이템을 맞춰 넣어 시너지를 터뜨리는 오토배틀러.",
+      "tags": [
+        "가방 그리드",
+        "시너지",
+        "오토배틀"
+      ],
+      "url": "https://secretbasesys.github.io/pack-forge-tactics/",
+      "thumb": "thumbs/pack-forge-tactics.webp",
+      "accent": "#6fd3ff"
+    },
+    {
+      "slug": "dice-chain-rpg",
+      "title": "다이스 체인 RPG",
+      "en": "Dice Chain RPG",
+      "version": "v7.27.0",
+      "date": "2026-11-27",
+      "genre": "dice",
+      "desc": "주사위 눈을 단조하고 연쇄를 터뜨리는 도파민 로그라이크 덱빌더.",
+      "tags": [
+        "주사위 단조",
+        "연쇄 배율",
+        "클래스 6종"
+      ],
+      "url": "https://secretbasesys.github.io/dice-chain-rpg/",
+      "thumb": "thumbs/dice-chain-rpg.webp",
+      "accent": "#c58bff"
+    },
+    {
+      "slug": "tiny-pixel-rogue",
+      "title": "타이니 픽셀 로그",
+      "en": "Tiny Pixel Rogue",
+      "version": "v4",
+      "date": "2026-11-25",
+      "genre": "action",
+      "desc": "거점 마을에서 의뢰를 받아 던전을 파고드는 픽셀 턴제 로그라이크.",
+      "tags": [
+        "마을 거점",
+        "턴제 전투",
+        "시드 공유"
+      ],
+      "url": "https://secretbasesys.github.io/tiny-pixel-rogue/",
+      "thumb": "thumbs/tiny-pixel-rogue.webp",
+      "accent": "#58e39a"
+    },
+    {
+      "slug": "slime-survivor",
+      "title": "슬라임 서바이버",
+      "en": "Slime Survivor",
+      "version": "v1",
+      "date": "2026-11-25",
+      "genre": "action",
+      "desc": "끝없이 몰려오는 슬라임을 베어내는 액션 서바이버.",
+      "tags": [
+        "뱀서라이크",
+        "자동 공격",
+        "레벨업 강화"
+      ],
+      "url": "./slime-survivor/",
+      "thumb": "thumbs/slime-survivor.webp",
+      "accent": "#58e39a"
+    }
+  ]
 }
