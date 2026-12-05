@@ -36,7 +36,11 @@
   function cardHTML(game, index) {
     const accent = game.accent || '#f5c542';
     const num = String(index + 1).padStart(2, '0');
-    const tags = (game.tags || []).map((t) => `<li>#${esc(t)}</li>`).join('');
+    // 태그는 검색용 낱말 — 카드에는 앞의 열 개만 보이고 나머지는 +N으로 접습니다(버전이 쌓여도 카드가 길어지지 않게).
+    const allTags = game.tags || [];
+    const MAX_TAGS = 10;
+    const tags = allTags.slice(0, MAX_TAGS).map((t) => `<li>#${esc(t)}</li>`).join('')
+      + (allTags.length > MAX_TAGS ? `<li class="more" title="${esc(allTags.slice(MAX_TAGS).join(', '))}">+${allTags.length - MAX_TAGS}</li>` : '');
     const flag = game.badge ? `<span class="flag">${esc(game.badge)}</span>` : '';
     const t = targetAttrs();
     const url = esc(game.url);
