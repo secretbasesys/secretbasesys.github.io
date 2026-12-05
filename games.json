@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "genres": [
     {
       "key": "all",
@@ -28,6 +28,34 @@
     }
   ],
   "games": [
+    {
+      "slug": "rail-craft",
+      "title": "레일 크래프트",
+      "en": "Rail Craft",
+      "version": "v1.0.0",
+      "date": "2026-12-06",
+      "genre": "tactic",
+      "desc": "밝은 낮 16비트 픽셀 철도 배차 퍼즐 — 역에서 역으로 드래그해 선로를 긋고, 증기기관차가 화물을 실어 나릅니다. 선로가 닿은 역에서만 화물이 쌓이고, 한도(6칸)를 넘으면 적체가 올라 배차가 멈춥니다. 화물 5종(밀·석탄·강철·생선·여행객)과 역 6종(농장·탄광·제철소·항구·마을·도시)의 사슬, 지형 값(풀 24·숲 44·다리 96·터널 132 G), 분기점 탭 방향 전환, 열차 정지/출발, 기차·화차 증설, 연속 배달 콤보. 캠페인 8지역(푸른 평원→대륙 횡단 메트로폴리스, 별 3개 조건) · 무한 배차 · 오늘의 노선. 360×640·390×844·1280×800 실입력 검증.",
+      "tags": [
+        "철도 퍼즐",
+        "선로 드래그",
+        "화물 배차",
+        "캠페인 8지역",
+        "무한 배차",
+        "오늘의 노선",
+        "분기점",
+        "증기기관차",
+        "픽셀 아트",
+        "16비트",
+        "배차 시뮬레이션",
+        "적체 관리",
+        "별 3개"
+      ],
+      "url": "https://secretbasesys.github.io/rail-craft/",
+      "thumb": "thumbs/rail-craft.webp",
+      "accent": "#7ec850",
+      "badge": "NEW"
+    },
     {
       "slug": "deep-core-miner",
       "title": "딥 코어 마이너",
@@ -61,7 +89,7 @@
       "url": "https://secretbasesys.github.io/deep-core-miner/",
       "thumb": "thumbs/deep-core-miner.webp",
       "accent": "#f0b95a",
-      "badge": "NEW"
+      "badge": ""
     },
     {
       "slug": "battle-stones",
@@ -81,7 +109,7 @@
       "url": "https://secretbasesys.github.io/battle-stones/",
       "thumb": "thumbs/battle-stones.webp",
       "accent": "#6cbf62",
-      "badge": "UPD"
+      "badge": ""
     },
     {
       "slug": "bounce-breaker",
@@ -101,7 +129,7 @@
       "url": "https://secretbasesys.github.io/bounce-breaker/",
       "thumb": "thumbs/bounce-breaker.webp",
       "accent": "#8fe8ff",
-      "badge": null
+      "badge": ""
     },
     {
       "slug": "sky-breaker",
@@ -121,7 +149,7 @@
       "url": "https://secretbasesys.github.io/sky-breaker/",
       "thumb": "thumbs/sky-breaker.webp",
       "accent": "#e0a34a",
-      "badge": "UPD"
+      "badge": ""
     },
     {
       "slug": "crown-and-hex",
@@ -138,7 +166,8 @@
       ],
       "url": "https://secretbasesys.github.io/crown-and-hex/",
       "thumb": "thumbs/crown-and-hex.webp",
-      "accent": "#f5c542"
+      "accent": "#f5c542",
+      "badge": ""
     },
     {
       "slug": "spark-squad",
@@ -155,7 +184,8 @@
       ],
       "url": "https://secretbasesys.github.io/spark-squad/",
       "thumb": "thumbs/spark-squad.webp",
-      "accent": "#6fd3ff"
+      "accent": "#6fd3ff",
+      "badge": ""
     },
     {
       "slug": "coaster-dice-tactics",
@@ -172,7 +202,8 @@
       ],
       "url": "https://secretbasesys.github.io/coaster-dice-tactics/",
       "thumb": "thumbs/coaster-dice-tactics.webp",
-      "accent": "#c58bff"
+      "accent": "#c58bff",
+      "badge": ""
     },
     {
       "slug": "bastion-architect",
@@ -189,7 +220,8 @@
       ],
       "url": "https://secretbasesys.github.io/bastion-architect/",
       "thumb": "thumbs/bastion-architect.webp",
-      "accent": "#f5c542"
+      "accent": "#f5c542",
+      "badge": ""
     },
     {
       "slug": "pack-forge-tactics",
@@ -206,7 +238,8 @@
       ],
       "url": "https://secretbasesys.github.io/pack-forge-tactics/",
       "thumb": "thumbs/pack-forge-tactics.webp",
-      "accent": "#6fd3ff"
+      "accent": "#6fd3ff",
+      "badge": ""
     },
     {
       "slug": "dice-chain-rpg",
@@ -223,7 +256,8 @@
       ],
       "url": "https://secretbasesys.github.io/dice-chain-rpg/",
       "thumb": "thumbs/dice-chain-rpg.webp",
-      "accent": "#c58bff"
+      "accent": "#c58bff",
+      "badge": ""
     },
     {
       "slug": "tiny-pixel-rogue",
@@ -240,7 +274,8 @@
       ],
       "url": "https://secretbasesys.github.io/tiny-pixel-rogue/",
       "thumb": "thumbs/tiny-pixel-rogue.webp",
-      "accent": "#58e39a"
+      "accent": "#58e39a",
+      "badge": ""
     },
     {
       "slug": "slime-survivor",
@@ -257,7 +292,8 @@
       ],
       "url": "./slime-survivor/",
       "thumb": "thumbs/slime-survivor.webp",
-      "accent": "#58e39a"
+      "accent": "#58e39a",
+      "badge": ""
     }
   ]
 }
