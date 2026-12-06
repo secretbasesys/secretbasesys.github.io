@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "genres": [
     {
       "key": "all",
@@ -29,6 +29,35 @@
   ],
   "games": [
     {
+      "slug": "rune-sweeper",
+      "title": "룬 스위퍼",
+      "en": "Rune Sweeper",
+      "version": "v1.0.0",
+      "date": "2026-12-07",
+      "genre": "tactic",
+      "desc": "밝은 16비트 픽셀 고대 유적 탐사 퍼즐 RPG — 보드의 숫자는 인접 8칸 몬스터 전투력의 합. 몬스터를 열면 그만큼 HP를 잃고 XP를 얻으며, HP 0은 살아 있고 0 미만일 때만 패배합니다. XP가 차면 즉시 레벨업(최대 HP +1·전체 회복·XP 이월). 보스를 처치하고 승천의 문을 밟으면 클리어. 5개 유적(사암→이끼→수정→하늘→태양), 몬스터 14종·보스 5종·기믹 14종(안개 주술사·쌍둥이 석상·룬 지뢰+해제 수호자·미믹·투시 수정구·회복 샘·3타 벽돌), 도감·업적 24종, 오늘의 유적(날짜 시드+모디파이어), 무한 유적(층마다 새 보드+영구 축복·최고 층 기록), 탭/길게 누르기/메모 모드/우클릭/자동 펼침, 0의 파문·검격·XP 구슬·레벨업 연출·보스 컷인, WebAudio 칩튠, 자동 저장 이어하기. 320·360·390·1280·가로 검증, 60fps.",
+      "tags": [
+        "유적 퍼즐",
+        "몬스터스위퍼",
+        "지뢰찾기 RPG",
+        "레벨업 회복",
+        "보스 승천문",
+        "5유적",
+        "몬스터 14",
+        "보스 5",
+        "기믹 14",
+        "도감",
+        "업적 24",
+        "오늘의 유적",
+        "무한 유적",
+        "자동 저장"
+      ],
+      "url": "https://secretbasesys.github.io/rune-sweeper/",
+      "thumb": "thumbs/rune-sweeper.webp",
+      "accent": "#2fb6a8",
+      "badge": "NEW"
+    },
+    {
       "slug": "rail-craft",
       "title": "레일 크래프트",
       "en": "Rail Craft",
@@ -55,7 +84,7 @@
       "url": "https://secretbasesys.github.io/rail-craft/",
       "thumb": "thumbs/rail-craft.webp",
       "accent": "#7ec850",
-      "badge": "NEW"
+      "badge": ""
     },
     {
       "slug": "deep-core-miner",
