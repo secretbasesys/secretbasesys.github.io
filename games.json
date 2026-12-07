@@ -29,6 +29,33 @@
   ],
   "games": [
     {
+      "slug": "flash-blade",
+      "title": "일섬 블레이드",
+      "en": "Flash Blade",
+      "version": "v1.0.0",
+      "date": "2026-12-07",
+      "genre": "action",
+      "desc": "어둠 위로 검광만 남는 원터치 일섬 액션 로그라이트 — 화면을 누르고 드래그하면 시간이 0.22배로 느려지며 베고 지나갈 적과 반사할 탄환이 표시되고, 손을 떼면 그 방향으로 초고속 일섬. 적을 베거나 탄환을 튕기면 재충전이 즉시 0이 되어 연쇄 일섬이 이어집니다. 3구역 15방(낭인·투척병·방패병 → 저격 드론·자폭 구체·연막 닌자 → 중장갑 기사·탄막 포탑·분신 암살자), 보스 3(붉은 귀면 사무라이·쌍포 기계 거미·2페이즈 천공의 검성), 검기 22종 3지선다, 무한 도장(10웨이브마다 보스), 도감·업적 15, 자동 저장/이어하기. 히트스톱 46~80ms·트라우마² 화면 흔들림·히트 플래시·잔상·연쇄 참격색, WebAudio 신스 BGM 3무드+효과음 18종. 320·360·390·768·1280·가로 검증, 60fps.",
+      "tags": [
+        "일섬",
+        "원터치 액션",
+        "액션 로그라이트",
+        "드래그 참격",
+        "탄환 반사",
+        "연쇄 일섬",
+        "보스 3",
+        "검기 22",
+        "무한 도장",
+        "도감",
+        "업적 15",
+        "자동 저장"
+      ],
+      "url": "https://secretbasesys.github.io/flash-blade/",
+      "thumb": "thumbs/flash-blade.webp",
+      "accent": "#5fe8ff",
+      "badge": "NEW"
+    },
+    {
       "slug": "rune-sweeper",
       "title": "룬 스위퍼",
       "en": "Rune Sweeper",
@@ -55,8 +82,7 @@
       ],
       "url": "https://secretbasesys.github.io/rune-sweeper/",
       "thumb": "thumbs/rune-sweeper.webp",
-      "accent": "#2fb6a8",
-      "badge": "NEW"
+      "accent": "#2fb6a8"
     },
     {
       "slug": "rail-craft",
@@ -84,8 +110,7 @@
       ],
       "url": "https://secretbasesys.github.io/rail-craft/",
       "thumb": "thumbs/rail-craft.webp",
-      "accent": "#7ec850",
-      "badge": ""
+      "accent": "#7ec850"
     },
     {
       "slug": "deep-core-miner",
@@ -119,8 +144,7 @@
       ],
       "url": "https://secretbasesys.github.io/deep-core-miner/",
       "thumb": "thumbs/deep-core-miner.webp",
-      "accent": "#f0b95a",
-      "badge": ""
+      "accent": "#f0b95a"
     },
     {
       "slug": "battle-stones",
@@ -139,8 +163,7 @@
       ],
       "url": "https://secretbasesys.github.io/battle-stones/",
       "thumb": "thumbs/battle-stones.webp",
-      "accent": "#6cbf62",
-      "badge": ""
+      "accent": "#6cbf62"
     },
     {
       "slug": "bounce-breaker",
@@ -159,8 +182,7 @@
       ],
       "url": "https://secretbasesys.github.io/bounce-breaker/",
       "thumb": "thumbs/bounce-breaker.webp",
-      "accent": "#8fe8ff",
-      "badge": ""
+      "accent": "#8fe8ff"
     },
     {
       "slug": "sky-breaker",
@@ -179,8 +201,7 @@
       ],
       "url": "https://secretbasesys.github.io/sky-breaker/",
       "thumb": "thumbs/sky-breaker.webp",
-      "accent": "#e0a34a",
-      "badge": ""
+      "accent": "#e0a34a"
     },
     {
       "slug": "crown-and-hex",
@@ -197,8 +218,7 @@
       ],
       "url": "https://secretbasesys.github.io/crown-and-hex/",
       "thumb": "thumbs/crown-and-hex.webp",
-      "accent": "#f5c542",
-      "badge": ""
+      "accent": "#f5c542"
     },
     {
       "slug": "spark-squad",
@@ -215,8 +235,7 @@
       ],
       "url": "https://secretbasesys.github.io/spark-squad/",
       "thumb": "thumbs/spark-squad.webp",
-      "accent": "#6fd3ff",
-      "badge": ""
+      "accent": "#6fd3ff"
     },
     {
       "slug": "coaster-dice-tactics",
@@ -233,8 +252,7 @@
       ],
       "url": "https://secretbasesys.github.io/coaster-dice-tactics/",
       "thumb": "thumbs/coaster-dice-tactics.webp",
-      "accent": "#c58bff",
-      "badge": ""
+      "accent": "#c58bff"
     },
     {
       "slug": "bastion-architect",
@@ -251,8 +269,7 @@
       ],
       "url": "https://secretbasesys.github.io/bastion-architect/",
       "thumb": "thumbs/bastion-architect.webp",
-      "accent": "#f5c542",
-      "badge": ""
+      "accent": "#f5c542"
     },
     {
       "slug": "pack-forge-tactics",
@@ -269,8 +286,7 @@
       ],
       "url": "https://secretbasesys.github.io/pack-forge-tactics/",
       "thumb": "thumbs/pack-forge-tactics.webp",
-      "accent": "#6fd3ff",
-      "badge": ""
+      "accent": "#6fd3ff"
     },
     {
       "slug": "dice-chain-rpg",
@@ -287,8 +303,7 @@
       ],
       "url": "https://secretbasesys.github.io/dice-chain-rpg/",
       "thumb": "thumbs/dice-chain-rpg.webp",
-      "accent": "#c58bff",
-      "badge": ""
+      "accent": "#c58bff"
     },
     {
       "slug": "tiny-pixel-rogue",
@@ -305,8 +320,7 @@
       ],
       "url": "https://secretbasesys.github.io/tiny-pixel-rogue/",
       "thumb": "thumbs/tiny-pixel-rogue.webp",
-      "accent": "#58e39a",
-      "badge": ""
+      "accent": "#58e39a"
     },
     {
       "slug": "slime-survivor",
@@ -323,8 +337,7 @@
       ],
       "url": "./slime-survivor/",
       "thumb": "thumbs/slime-survivor.webp",
-      "accent": "#58e39a",
-      "badge": ""
+      "accent": "#58e39a"
     }
   ]
 }
