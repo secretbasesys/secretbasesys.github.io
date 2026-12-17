@@ -295,7 +295,7 @@ button { font-family: inherit; color: inherit; border: 0; background: none; curs
   animation: fadeUp .25s ease-out both;
 }
 
-#pausebox { position: absolute; inset: 0; z-index: 6; display: flex; align-items: center; justify-content: center; background: rgba(10,8,12,.72); padding: 20px; }
+#pausebox { position: fixed; inset: 0; z-index: 9; display: flex; align-items: center; justify-content: center; background: rgba(10,8,12,.72); padding: 20px; }
 #pausebox .card { width: min(320px, 88%); text-align: center; }
 #pausebox .row2 { margin: 10px 0 6px; }
 
@@ -330,7 +330,7 @@ button { font-family: inherit; color: inherit; border: 0; background: none; curs
 }
 
 /* ---------- 결과 ---------- */
-#result { position: absolute; inset: 0; z-index: 7; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(8,6,10,.78); }
+#result { position: fixed; inset: 0; z-index: 8; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(8,6,10,.78); overflow-y: auto; -webkit-overflow-scrolling: touch; }
 #result .card { width: min(380px, 94%); text-align: center; padding: 16px 16px 14px; }
 #result .res-h { font-family: 'BHS','Noto'; font-size: 34px; line-height: 1; margin: 2px 0 2px; color: #1d1608; }
 #result .res-h.win { color: #7a4f06; text-shadow: 0 2px 0 rgba(255,224,140,.6); }
@@ -347,6 +347,23 @@ button { font-family: inherit; color: inherit; border: 0; background: none; curs
 
 /* ---------- 가로 ---------- */
 @media (orientation: landscape) and (max-height: 520px) {
+  .briefwrap { align-items: flex-start; padding: 8px 14px 12px; }
+  .briefcard { max-width: 660px; padding: 10px 13px; }
+  .briefcard h2 { font-size: 21px; margin: 1px 0 4px; }
+  .briefcard p { font-size: 11.5px; line-height: 1.42; margin-bottom: 4px; }
+  .lbl { margin-top: 5px; font-size: 9.5px; }
+  .enemyrow, .allyrow { margin: 3px 0 6px; gap: 6px; }
+  .mini { font-size: 10.5px; padding: 2px 7px 2px 2px; }
+  .mini img { width: 20px; height: 20px; }
+  .tipbox { padding: 6px 9px; font-size: 11px; margin: 6px 0; }
+  #brief-go { padding: 9px; font-size: 14px; }
+  #result { align-items: flex-start; padding: 8px; }
+  #result .card { width: min(640px, 98%); padding: 10px 14px; }
+  #result .res-h { font-size: 24px; }
+  #result .stars { font-size: 18px; margin: 2px 0 5px; letter-spacing: 4px; }
+  #result .rrow { font-size: 11.5px; padding: 3px 2px; }
+  #result .btns { flex-direction: row; gap: 7px; margin-top: 8px; }
+  #result .btns .btn { flex: 1; padding: 9px 6px; font-size: 12.5px; }
   #topbar { padding-top: calc(4px + env(safe-area-inset-top)); padding-bottom: 4px; }
   #battle-name { font-size: 14px; }
   .chip img { width: 24px; height: 24px; }
@@ -2698,10 +2715,10 @@ BC.UI = (function () {
     }
     svg += '</svg>';
     // 지형 표식
-    svg += mark('castle', 4, 68, 0.8) + mark('tree', 38, 63, 0.75) + mark('bridge', 64, 46, 0.7) +
+    svg += mark('castle', 4, 68, 0.8) + mark('tree', 47, 66, 0.7) + mark('bridge', 64, 46, 0.7) +
       mark('mt', 3, 33, 0.95) + mark('hill', 22, 44, 0.7) + mark('tree', 92, 56, 0.7) +
       mark('crown', 62, 2, 0.85) + mark('castle', 92, 26, 0.7) + mark('mt', 84, 8, 0.6) +
-      `<div class="compass"><svg viewBox="0 0 80 80" width="64" height="64">
+      `<div class="compass" style="right:auto;left:5%;bottom:3%"><svg viewBox="0 0 80 80" width="64" height="64">
          <circle cx="40" cy="40" r="30" fill="none" stroke="rgba(60,40,18,.35)" stroke-width="1.6"/>
          <circle cx="40" cy="40" r="24" fill="none" stroke="rgba(60,40,18,.2)" stroke-width="1"/>
          <path d="M40 10 L46 40 L40 70 L34 40 Z" fill="rgba(60,40,18,.28)"/>
