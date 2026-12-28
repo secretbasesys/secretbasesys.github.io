@@ -81,7 +81,7 @@
 | 봇 시뮬 `tools/sim_test.py 100` (캠페인 100런, 시드 고정, `tools/bot.js`) | 완주 **21 / 100 (21.0%)** · 평균 4.10 테이블 · 평균 36.4핸드 · 예외 0 · 누적 통과율 **T1 83.0 → T2 70.0 → T3 67.0 → T4 51.0 → T5 47.0 → T6 39.0 → T7 32.0 → T8 21.0%** (단조 감소, 최대 낙폭 16.0%p) |
 | 봇 시뮬 커버리지 | 카드룸 **8/8** · 유물 **24/24** · 인장 **4/4** (gold 21 · mirror 21 · river2x 21 · wild 20런에서 적용) · 엿보기 4,331회 · 컬러 콜 5,247회 · 적중 4,777회(91.0%) |
 | 5해상도 E2E `tools/qa.py` (CDP 실터치 · 타이틀→도감→캠페인→인트로→엿보기→컬러 콜→쇼다운→결과→클리어→유물→상점 구매/인장→T2→메뉴→저장→새로고침 이어하기→런 포기→오늘의 서킷) | **5해상도 × 90 = 450 / 450** · 콘솔/페이지 에러 0 · 가로 오버플로 0 · 글씨 잘림 0 · 요소 겹침 0 |
-| 라이브 스모크 `tools/live_smoke.py` | HTTP 200 · md5 로컬 일치 · 허브 카드 확인 (아래 배포 정보) |
+| 라이브 스모크 `tools/live_smoke.py` | **22 / 22** — HTTP 200 · md5 `1ebb5fec…` 로컬 일치 · 1,270,646 B · 허브 `games.json` 최상단 `river-caller` v1.0.0(NEW 1개) · 썸네일 WebP 200 · 라이브 실터치 엿보기→컬러 콜→결과 · 콘솔 에러 0 |
 
 ## 파일
 - `src/eval.js` 족보 판정기(WILD=52) · `src/data.js` 8테이블·보스·인장4·유물24·업적20·서킷규칙6 · `src/audio.js` WebAudio SFX+BGM · `src/engine.js` 엔진 · `src/ui.js` UI · `src/style.css` · `src/page.html` · `src/main.js`
@@ -89,7 +89,8 @@
 - `tools/`: `gen_art.py`(images CLI 42장) · `prep_assets.py` · `ref_eval.py` · `xcheck.py` · `bot.js` · `sim_test.py` · `cov.js` · `cov_test.py` · `qa.py` · `live_smoke.py`
 - `assets/` 42 WebP · `shots/v100/` 대표 스크린샷
 
-## 배포 정보
-- 저장소: `secretbasesys/river-caller` (main) — 커밋 해시는 아래에 후속 커밋으로 기록
-- 아케이드 허브: `secretbasesys/secretbasesys.github.io` `games.json` 맨 위 `river-caller` v1.0.0 + `thumbs/river-caller.webp`(960×540)
-- 라이브 md5 / 바이트 크기: 아래 기록 참조
+## 배포 정보 (v1.0.0)
+- **라이브**: https://secretbasesys.github.io/river-caller/ — HTTP 200 · md5 `1ebb5fecdafc880492955363e1462c6e` · **1,270,646 B** (로컬 `index.html` = `downloads/river-caller.html` = 허브 `river-caller/index.html` 과 바이트 일치)
+- **호스팅**: 아케이드 허브 저장소 `secretbasesys/secretbasesys.github.io` 의 하위 경로 `river-caller/index.html` (＋ `river-caller/README.md`, `river-caller/RESEARCH.md`). 별도 저장소 `secretbasesys/river-caller` 생성은 GitHub 연결 권한이 기존 연결 저장소 5곳으로 제한돼 `createRepository` 403 으로 거절되어, 계획서가 허용한 **허브 하위 경로 fallback** 으로 배포했다(로컬 git 저장소 `work/river-caller/repo` 에 동일 커밋 `867b22c` 보관).
+- **허브 커밋**: `871530a` — `games.json` 맨 위 `river-caller` v1.0.0 (badge NEW, 기존 `duel-heads-up` NEW 해제, 46게임) ＋ `thumbs/river-caller.webp`(960×540, 27,368 B) ＋ `river-caller/`
+- **라이브 스모크** `tools/live_smoke.py`: 22 / 22 통과 (HTTP 200 · md5 일치 · 허브 카드/썸네일/NEW 1개 · 라이브 실터치로 인트로→엿보기→컬러 콜→리버→결과 · 콘솔 에러 0)
