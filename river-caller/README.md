@@ -109,7 +109,7 @@
 | 엔드리스 봇 `sim_endless.json` (60런, 최대 20층까지) | 챔피언 15런 전부 T9+ 진입 · 최고 **T28** · 9~17층에서 버스트 · 예외 0 · 도구 30/30 · 인장 4/4 |
 | 스테이크 봇 `sim_gold.json`(30런, ×1.4) / `sim_vip.json`(30런, ×1.8) | 골드 러시 완주 **5/30 (16.7%)** · VIP **2/30 (6.7%)** · 예외 0 |
 | 5해상도 E2E `tools/qa.py` (CDP 실터치: 타이틀 스테이크 → 도감 6탭 → 캠페인 → 엿보기 → 컬러 콜(보드 4장 비가림) → 결과(배지 잘림) → 로그 UI/필터 → 클리어/상점 → T2 시너지 HUD → 새로고침 이어하기 → 챔피언 → 엔드리스 T9 → 런 포기 → 오늘의 서킷) | **5해상도 × 117 = 585 / 585** · 콘솔/페이지 에러 0 · 가로 오버플로 0 · 글씨 잘림 0 · 요소 겹침 0 · 컬러 콜 보드 4장 비가림(오버랩 0px·elementFromPoint) |
-| 라이브 스모크 `tools/live_smoke.py` | **__LIVE_SMOKE__** — HTTP 200 · md5 `__MD5__` 로컬 일치 · __BYTES__ B · 허브 `games.json` `river-caller` v1.1.0 · 라이브 실터치 엿보기→컬러 콜→결과 · 콘솔 에러 0 |
+| 라이브 스모크 `tools/live_smoke.py` | **25 / 25** — HTTP 200 · md5 `6b72e04bb825d683f53ff8f5c2add1e5` 로컬 일치 · 1,340,445 B · 허브 `games.json` `river-caller` v1.1.0 · 라이브 실터치 엿보기→컬러 콜(보드 4장 비가림)→결과 · 핸드 로그·시너지 HUD · 콘솔 에러 0 |
 
 ## 파일
 - `src/eval.js` 족보 판정기(WILD=52) · `src/data.js` 8테이블·보스·인장4·유물30·시너지4·스테이크3·업적28·서킷규칙6 · `src/audio.js` WebAudio SFX+BGM · `src/engine.js` 엔진(스테이크·엔드리스·시너지·로그) · `src/ui.js` UI · `src/style.css` · `src/page.html` · `src/main.js`
@@ -120,4 +120,4 @@
 ## 배포 정보 (v1.1.0)
 - **라이브**: https://secretbasesys.github.io/river-caller/ — HTTP 200 · md5 `6b72e04bb825d683f53ff8f5c2add1e5` · **1,340,445 B** (로컬 `index.html` = `downloads/river-caller.html` = 허브 `river-caller/index.html` 바이트 일치)
 - **호스팅**: 아케이드 허브 저장소 `secretbasesys/secretbasesys.github.io` 하위 경로 `river-caller/index.html` (+ `README.md`, `RESEARCH.md`). 병렬 작업 `final-table` v1.0.0 커밋(`637c896`·`973240d`) 위에 이어 올려 `final-table`·`duel-heads-up`·`grand-holdem` 등 기존 게임 항목 보존.
-- **허브 커밋**: `__COMMIT__` — `games.json` 의 `river-caller` 항목만 v1.1.0 으로 갱신(NEW 배지는 `final-table` 유지) + `river-caller/` 3파일
+- **허브 커밋**: `dcd7e63` — `games.json` 의 `river-caller` 항목만 v1.1.0 으로 갱신(NEW 배지는 `final-table` 유지) + `river-caller/` 3파일 (+ README 배포 정보 커밋)
