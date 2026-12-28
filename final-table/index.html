@@ -2828,7 +2828,8 @@ FT.Audio = (function () {
       if (h.phase === 'ended') {
         const end = h.result && h.result.end;
         const hasRv = !!(h.result && h.result.review);
-        const wait = end ? 2200 : (hasRv ? (h.fast ? 1700 : 2500) : (h.fast ? 420 : 1350));
+        const isSD = !!(h.result && h.result.type === 'showdown');
+        const wait = end ? 2200 : (hasRv ? (h.fast ? 1700 : 2500) : (h.fast ? 420 : (isSD ? 2000 : 1350)));
         await delay(wait);
         if (Eng.table !== t || t.gen !== gen) return;
         if (end) { HOOK.render(); return; }
