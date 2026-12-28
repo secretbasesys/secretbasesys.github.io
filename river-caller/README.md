@@ -119,25 +119,25 @@
 - 오버레이: 인트로(보스·하우스 룰·목표·블라인드·엿보기·수수료·스테이크) / 클리어(수수료 + 유물 3택 + **3택 리롤** + 시너지) / 상점 / 챔피언(**리노 챔피언 인증서** + → 엔드리스 계속) / 버스트
 - 반응형 5해상도: 320×568 · 360×640 · 390×844 (세로) · 844×390 (가로 2단 그리드) · 1280×800 (데스크톱 2단). 전부 `word-break: keep-all`.
 
-## 검증 (v1.1.0)
+## 검증 (v1.2.0)
 
 | 검증 | 결과 |
 |---|---|
 | 족보 교차검증 `tools/xcheck.py` — Python 완전 탐색 레퍼런스 ↔ JS 해석적 `RCEval` | **3,905건 · 불일치 0** (nat5 1000 · nat7 1000 · wild1_5 500 · wild1_7 700 · wild2_5 300 · wild2_7 120 · neutral7 250 · special 35) |
-| 기능 커버리지 `tools/cov_test.py` (기존 66 + 신규 유물 6종 · 시너지 4계열 2/3세트 · 스테이크 3단계 · 엔드리스 T9/T10/T12/챔피언→T9 · 업적 8종 · 핸드 로그 20핸드 상한 · rc_save_v1 구세이브 호환) | **107 / 107** · 페이지 에러 0 |
-| 봇 시뮬 `tools/sim_test.py 60 10 sim_result.json camp` | 완주 **15 / 60 (25.0%)** · 평균 3.78 테이블 · 평균 38.1핸드 · 예외 0 · 누적 통과율 **T1 81.7 → T2 68.3 → T3 65.0 → T4 45.0 → T5 38.3 → T6 28.3 → T7 26.7 → T8 25.0%** (단조 감소, 최대 낙폭 20.0%p) · 카드룸 8/8 · **도구 30/30** · 인장 4/4(gold 12·mirror 12·river2x 13·wild 12) · 엿보기 687 · 컬러 콜 942 · 적중 816(86.6%) |
-| 엔드리스 봇 `sim_endless.json` (60런, 최대 20층까지) | 챔피언 15런 전부 T9+ 진입 · 최고 **T28** · 9~17층에서 버스트 · 예외 0 · 도구 30/30 · 인장 4/4 |
-| 스테이크 봇 `sim_gold.json`(30런, ×1.4) / `sim_vip.json`(30런, ×1.8) | 골드 러시 완주 **5/30 (16.7%)** · VIP **2/30 (6.7%)** · 예외 0 |
-| 5해상도 E2E `tools/qa.py` (CDP 실터치: 타이틀 스테이크 → 도감 6탭 → 캠페인 → 엿보기 → 컬러 콜(보드 4장 비가림) → 결과(배지 잘림) → 로그 UI/필터 → 클리어/상점 → T2 시너지 HUD → 새로고침 이어하기 → 챔피언 → 엔드리스 T9 → 런 포기 → 오늘의 서킷) | **5해상도 × 117 = 585 / 585** · 콘솔/페이지 에러 0 · 가로 오버플로 0 · 글씨 잘림 0 · 요소 겹침 0 · 컬러 콜 보드 4장 비가림(오버랩 0px·elementFromPoint) |
-| 라이브 스모크 `tools/live_smoke.py` | **25 / 25** — HTTP 200 · md5 `6b72e04bb825d683f53ff8f5c2add1e5` 로컬 일치 · 1,340,445 B · 허브 `games.json` `river-caller` v1.1.0 · 라이브 실터치 엿보기→컬러 콜(보드 4장 비가림)→결과 · 핸드 로그·시너지 HUD · 콘솔 에러 0 |
+| 기능 커버리지 `tools/cov_test.py` (v1.1.0 107 + v1.2.0 53 — 스트릭 1→5연속·초기화·패스 유지·상한 ×2.6·부스터·더블 리버 찬스·무료 패스 보험·프리뷰 / 리롤 무료·● 20·부족 거부·소유 제외·테이블별 재충전 / 신규 도구 6종 / 시너지 4계열 4세트 / 업적 8종 / 챔피언 인증서 최고 핸드 비교·패널 5장 / 7일 스트릭 / v1.1.0 세이브 호환) | **160 / 160** · 페이지 에러 0 |
+| 봇 시뮬 `tools/sim_test.py 60 10 sim_result.json camp` | 완주 **12 / 60 (20.0%)** · 평균 3.92 테이블 · 평균 35.0핸드 · 예외 0 · 누적 통과율 **T1 83.3 → T2 70.0 → T3 63.3 → T4 51.7 → T5 43.3 → T6 33.3 → T7 26.7 → T8 20.0%** (단조 감소, 최대 낙폭 13.3%p) · 카드룸 8/8 · **도구 36/36** · 인장 4/4(gold 12·mirror 13·river2x 13·wild 12) · 엿보기 611 · 컬러 콜 867 · 적중 739(85.2%) · 최고 스트릭 기록 |
+| 엔드리스 봇 `sim_endless.json` (60런, 최대 20층까지) | 챔피언 12런 중 10런 T9+ 진입 · 최고 **T19** · 예외 0 · 도구 36/36 · 인장 4/4 · T9~T19 터치 |
+| 스테이크 봇 `sim_gold.json`(30런, ×1.4) / `sim_vip.json`(30런, ×1.8) | 골드 러시 완주 **6/30 (20.0%)** · VIP **4/30 (13.3%)** · 예외 0 |
+| 5해상도 E2E `tools/qa.py` (CDP 실터치: 타이틀 스테이크·7일 스트릭 → 도감 6탭(유물 36·업적 36) → 캠페인 → 엿보기 → 컬러 콜(보드 4장 비가림 + 패널 상단 스트릭) → 결과(배지 스트릭 + `🔥 3연속 적중!` 배너 + `승리!` 배너 POT·보드 비겹침) → 로그 UI/필터 → 클리어(3택 리롤 무료·● 20) → 상점 → T2 시너지 HUD → 새로고침 이어하기 → 챔피언(인증서 카드 5장) → 엔드리스 T9 → 런 포기 → 오늘의 서킷) | **5해상도 × 127 = 635 / 635** · 콘솔/페이지 에러 0 · 가로 오버플로 0 · 글씨 잘림 0 · 요소 겹침 0 · 컬러 콜 보드 4장 비가림(오버랩 0px·elementFromPoint) · 승리! 배너 ↔ POT 0px · ↔ 보드 0px · 펠트 안 (320×568 포함 5해상도) |
+| 라이브 스모크 `tools/live_smoke.py` | **28 / 28** — HTTP 200 · md5 `9d17c96771e0082822a7ca67d1f6d274` 로컬 일치 · 1,394,282 B · 허브 `games.json` `river-caller` v1.2.0 · 타이틀 스트릭 · 라이브 실터치 엿보기→컬러 콜(보드 4장 비가림 + 스트릭 패널)→결과 · 승리! 배너 POT·보드 비겹침 · 핸드 로그·시너지 HUD · 콘솔 에러 0 |
 
 ## 파일
-- `src/eval.js` 족보 판정기(WILD=52) · `src/data.js` 8테이블·보스·인장4·유물30·시너지4·스테이크3·업적28·서킷규칙6 · `src/audio.js` WebAudio SFX+BGM · `src/engine.js` 엔진(스테이크·엔드리스·시너지·로그) · `src/ui.js` UI · `src/style.css` · `src/page.html` · `src/main.js`
-- `build.py` → 단일 HTML(폰트 서브셋 woff2 + 48장 WebP 인라인)
-- `tools/`: `gen_art.py`(images CLI 48장) · `prep_assets.py` · `ref_eval.py` · `xcheck.py` · `bot.js` · `sim_test.py` · `cov.js` · `cov_test.py` · `qa.py` · `live_smoke.py`
-- `assets/` 48 WebP · `shots/v110/` 5해상도 스크린샷 (01_title … 12_endless, 13_log, 14_codex_relics)
+- `src/eval.js` 족보 판정기(WILD=52) · `src/data.js` 8테이블·보스·인장4·유물36·시너지4(t2~t4)·스테이크3·업적36·서킷규칙6 · `src/audio.js` WebAudio SFX+BGM · `src/engine.js` 엔진(스트릭·리롤·인증서·시너지 4세트·엔드리스·로그) · `src/ui.js` UI · `src/style.css` · `src/page.html` · `src/main.js`
+- `build.py` → 단일 HTML(폰트 서브셋 woff2 + 54장 WebP 인라인)
+- `tools/`: `gen_art.py`(images CLI 54장) · `prep_assets.py` · `ref_eval.py` · `xcheck.py` · `bot.js` · `sim_test.py` · `cov.js` · `cov_test.py` · `qa.py` · `live_smoke.py`
+- `assets/` 54 WebP · `shots/v120/` 5해상도 스크린샷 (01_title … 12_endless)
 
-## 배포 정보 (v1.1.0)
-- **라이브**: https://secretbasesys.github.io/river-caller/ — HTTP 200 · md5 `6b72e04bb825d683f53ff8f5c2add1e5` · **1,340,445 B** (로컬 `index.html` = `downloads/river-caller.html` = 허브 `river-caller/index.html` 바이트 일치)
-- **호스팅**: 아케이드 허브 저장소 `secretbasesys/secretbasesys.github.io` 하위 경로 `river-caller/index.html` (+ `README.md`, `RESEARCH.md`). 병렬 작업 `final-table` v1.0.0 커밋(`637c896`·`973240d`) 위에 이어 올려 `final-table`·`duel-heads-up`·`grand-holdem` 등 기존 게임 항목 보존.
-- **허브 커밋**: `dcd7e63` — `games.json` 의 `river-caller` 항목만 v1.1.0 으로 갱신(NEW 배지는 `final-table` 유지) + `river-caller/` 3파일 (+ README 배포 정보 커밋)
+## 배포 정보 (v1.2.0)
+- **라이브**: https://secretbasesys.github.io/river-caller/ — HTTP 200 · md5 `9d17c96771e0082822a7ca67d1f6d274` · **1,394,282 B** (로컬 `index.html` = `downloads/river-caller.html` = 허브 `river-caller/index.html` 바이트 일치)
+- **호스팅**: 아케이드 허브 저장소 `secretbasesys/secretbasesys.github.io` 하위 경로 `river-caller/index.html` (+ `README.md`, `RESEARCH.md`). `git pull --rebase` 후 `final-table` v1.0.0·NEW 배지·`duel-heads-up`·`grand-holdem` 등 기존 게임 항목 보존 확인.
+- **허브 커밋**: `0871d06` — `games.json` 의 `river-caller` 항목만 v1.2.0 으로 갱신 + `river-caller/` 3파일 (+ 이 README 배포 정보 커밋)
