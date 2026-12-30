@@ -2725,7 +2725,7 @@ img { -webkit-user-drag: none; }
   function renderInfo(h) {
     const bi = G.boardInfo ? G.boardInfo() : null;
     const setInfo = function (el, info, res, street) {
-      if (!info || !info.cat || info.cat < 0) { el.innerHTML = '<b>–</b><span>오픈 전</span>'; return; }
+      if (!info || info.cat == null || info.cat < 0) { el.innerHTML = '<b>–</b><span>오픈 전</span>'; return; }
       let sub;
       if (info.cat >= 0 && h && h.boardN >= 5) sub = res ? (res.res === 1 ? '승리!' : res.res === 0.5 ? '무승부' : '패') : '메이드';
       else if (info.outs && info.outs.length) sub = '아웃츠 ' + info.outs.length;
@@ -2754,7 +2754,7 @@ img { -webkit-user-drag: none; }
     const bi = G.boardInfo ? G.boardInfo() : null;
     let name = '–';
     if (h) {
-      if (h.street === 0 || !bi || bi.a.cat < 0) name = EV.holeLabel(h.hole.p[0].c, h.hole.p[1].c);
+      if (h.street === 0 || !bi || !bi.a || bi.a.cat < 0) name = EV.holeLabel(h.hole.p[0].c, h.hole.p[1].c);
       else name = 'A ' + SHORT_CAT[bi.a.cat] + ' · B ' + SHORT_CAT[bi.b.cat];
     }
     $('myHandName').textContent = name;
