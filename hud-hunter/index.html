@@ -2759,9 +2759,9 @@ img { -webkit-user-drag: none; user-select: none; }
           } else break;
         }
         if (t.hand.phase !== 'done') throw new Error('hand stuck phase=' + t.hand.phase + ' street=' + t.hand.street);
-        // 칩 보존 검사: 스택 합 + 팟(0) == 시작 총량 + 리바이
-        const total = t.seats.reduce(function (a, s) { return a + s.stack; }, 0) + (t.seats.reduce(function (a, s) { return a + s.contrib; }, 0));
-        const expect = 6 * D.START + (t._injected || 0);
+        // 칩 보존 검사: 핸드 종료 직후 스택 합 == 시작 총량 + AI 리바이(_injected) + 히어로 리바이(세션.rebuys) — 팟은 이미 분배됨
+        const total = t.seats.reduce(function (a, s) { return a + s.stack; }, 0);
+        const expect = 6 * D.START + (t._injected || 0) + (t.session.rebuys || 0) * D.START;
         if (total !== expect) out.consViol++;
       }
       out.hands = t.session.hands;
