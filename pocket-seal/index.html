@@ -3276,6 +3276,7 @@ b, strong { font-weight: 800; }
       }
     }
     else if (type === 'gold') { toast(data.label + ' 엽전 +' + data.amt, 'gold'); }
+    else if (type === 'hand') { sfx('mokugyo'); }
     else if (type === 'street') {
       if (data.street === 1) sfx('flip');
       else if (data.street === 2) sfx('deal');
